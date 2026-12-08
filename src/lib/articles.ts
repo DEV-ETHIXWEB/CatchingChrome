@@ -1340,6 +1340,152 @@ export const ARTICLES: Article[] = [
       { type: 'cta', label: 'Plan a team trip with Ryan', href: '/commercial' },
     ],
   },
+  {
+    slug: 'sea-lion-removal-salmon',
+    title: 'Will Removing Sea Lions Save Salmon? What New Research Says',
+    seoTitle: 'Sea Lion Removal and Salmon: What New Research Says',
+    excerpt:
+      'Does sea lion removal help salmon? Explore new research, Columbia River findings, and the debate over predator management and salmon recovery.',
+    category: 'Salmon',
+    date: '2026-12-08',
+    readMins: 5,
+    image: '/Gallery/opt/20220926_122726-scaled-full.webp',
+    imageAlt:
+      'Angler holding a large Chinook salmon aboard a guide boat on a sunny day',
+    body: [
+      {
+        type: 'p',
+        text: "A sea lion rises beside a boat with a salmon in its jaws, and the answer can seem obvious: fewer sea lions, more salmon. The science is less simple. New research suggests broad sea lion removal may do little to rebuild ocean salmon populations, while targeted management at certain river bottlenecks has produced different results.",
+      },
+      {
+        type: 'p',
+        text: "For anglers, what matters is where predation threatens a run and whether removal improves the conditions fish need to survive.",
+      },
+      { type: 'h2', text: "What the November 2026 Study Found" },
+      {
+        type: 'p',
+        text: "On November 19, 2026, researchers from NOAA Fisheries and Oregon State University published a [study in Science](https://doi.org/10.1126/science.aeb1122). The team used an ecosystem model of the Northern California Current, off Northern California, Oregon, and Washington, as [NOAA's study summary explains](https://www.fisheries.noaa.gov/feature-story/new-research-finds-culling-seals-sea-lions-ocean-unlikely-benefit-salmon). The model examined how broad reductions in marine mammals and seabirds could affect Chinook and coho salmon.",
+      },
+      {
+        type: 'img',
+        src: "/articles/sea-lion-removal-salmon/food-web.webp",
+        alt: "Marine food web diagram: sea lions eat juvenile salmon, Pacific hake and jack mackerel, while hake and mackerel also affect young salmon",
+        width: 1600,
+        height: 900,
+        graphic: true,
+      },
+      {
+        type: 'p',
+        text: "The model found that widespread reductions in seals, sea lions, and seabirds produced small and uncertain net changes in salmon biomass. Predators eat more than salmon. Pinnipeds also consume Pacific hake and jack mackerel, which can compete with or prey on young salmon. Removing those predators can leave more of these fish in the food web, offsetting some expected gains.",
+      },
+      {
+        type: 'p',
+        text: "Reducing hake produced a greater potential increase in salmon biomass than reducing pinnipeds. Hake are far more abundant in the modeled ecosystem, so their combined impact can be substantial even though juvenile salmon make up only a small part of their diet. However, increasing hake fishing is not a simple fix: the fishery can catch salmon as bycatch, potentially erasing some benefit.",
+      },
+      {
+        type: 'p',
+        text: "This was a model, not a field experiment. Its regional findings do not predict what would happen at every river or salmon run.",
+      },
+      { type: 'h2', text: "Why River Chokepoints Are Different" },
+      {
+        type: 'img',
+        src: "/articles/sea-lion-removal-salmon/open-ocean-vs-river-chokepoint.webp",
+        alt: "Open ocean versus river chokepoint: Chinook salmon are spread out in the ocean but concentrated below a dam, where predation pressure can be higher",
+        width: 1600,
+        height: 900,
+        graphic: true,
+      },
+      {
+        type: 'p',
+        text: "A dam tailrace differs from the open ocean. At migration bottlenecks, fish gather in predictable places and become easier targets for sea lions.",
+      },
+      {
+        type: 'p',
+        text: "The [Washington Department of Fish and Wildlife reports](https://wdfw.wa.gov/species-habitats/at-risk/species-recovery/sea-lion-management) that from October 2020 through December 2025, managers lethally removed 124 California sea lions and 116 Steller sea lions at Bonneville Dam and Willamette Falls. The agency estimates these efforts saved more than 50,000 adult salmonids from predation.",
+      },
+      {
+        type: 'p',
+        text: "Willamette Falls shows why location matters. Managers estimated sea lions consumed about 33% of returning adult winter steelhead in 2017. After several years of targeted removals, the estimated predation rate fell below 2% in 2023. These figures describe one vulnerable steelhead population at one site, not the likely result of broad coastal or ocean removal.",
+      },
+      {
+        type: 'img',
+        src: "/articles/sea-lion-removal-salmon/columbia-river-example.webp",
+        alt: "Columbia River example: 124 California and 116 Steller sea lions removed from October 2020 to December 2025, more than 50,000 adult salmonids estimated saved, and predation on Willamette Falls winter steelhead down from 33% in 2017 to under 2% in 2023",
+        width: 1600,
+        height: 900,
+        graphic: true,
+      },
+      {
+        type: 'p',
+        text: "[NOAA's Section 120 program](https://www.fisheries.noaa.gov/west-coast/marine-mammal-protection/marine-mammal-protection-act-section-120-pinniped-removal) also focuses on identifiable animals and documented impacts at specific sites, rather than widespread ocean culling.",
+      },
+      { type: 'h2', text: "Why Congress Is Debating Wider Authority" },
+      {
+        type: 'p',
+        text: "[House Bill 9621](https://www.congress.gov/bill/119th-congress/house-bill/9621/all-info), the Northwest Endangered Salmon Predation Prevention Act of 2026, introduced by Reps. Michael Baumgartner and Emily Randall, would expand federal authority for lethal management of seals and sea lions.",
+      },
+      {
+        type: 'p',
+        text: "Supporters, including the Columbia River Inter-Tribal Fish Commission and the Northwest Indian Fisheries Commission, say predation can undermine salmon recovery. They argue state and tribal managers need practical tools to protect fish central to treaty rights, ecosystems, and regional fisheries.",
+      },
+      {
+        type: 'p',
+        text: "Critics say evidence from upstream hotspots does not automatically justify wider removal. [Rep. Jared Huffman questioned whether science supports expansion beyond those locations](https://www.seafoodsource.com/news/us-house-committee-advances-bill-expanding-culling-of-salmon-eating-seals-and-sea-lions), while [Rep. Val Hoyle raised concerns about consultation with Oregon tribes](https://www.spokesman.com/stories/2026/jul/23/congress-weighs-killing-more-seals-sea-lions-to-sa/). In September 2026, the [House Natural Resources Committee amended the bill](https://www.seafoodsource.com/news/us-house-committee-advances-bill-expanding-culling-of-salmon-eating-seals-and-sea-lions) to limit lethal-management provisions to freshwater and direct NOAA Fisheries to study sea lion predation along the Oregon coast. As of December 4, 2026, it had advanced out of committee but had not become law.",
+      },
+      { type: 'h2', text: "What Anglers Should Take From the Debate" },
+      {
+        type: 'p',
+        text: "When someone says sea lion removal will save salmon, ask:",
+      },
+      {
+        type: 'ul',
+        items: [
+          "Where is predation happening? Fish concentrated below a dam face different risks from salmon spread across the ocean.",
+          "Which fish are affected? Adult steelhead at one falls are not the same as juvenile Chinook offshore.",
+          "What else limits recovery? Dams, degraded habitat, fishing impacts, changing ocean conditions, and food-web shifts all influence survival.",
+        ],
+      },
+      {
+        type: 'p',
+        text: "Anglers can recognize the harm predators may cause at a bottleneck without assuming every sea lion is a major obstacle to salmon recovery. Effective management starts with evidence about a specific place, population, and impact.",
+      },
+      {
+        type: 'img',
+        src: "/articles/sea-lion-removal-salmon/three-questions.webp",
+        alt: "Three questions to ask before removing predators: where, which species, and what else is changing",
+        width: 1600,
+        height: 900,
+        graphic: true,
+      },
+      { type: 'h2', text: "Fish Oregon With Local Knowledge" },
+      {
+        type: 'p',
+        text: "Salmon recovery has no single fix. Understanding where fish are vulnerable and what affects a run gives anglers a clearer view of the resource.",
+      },
+      {
+        type: 'p',
+        text: "Catching Chrome Guide Service offers guided Oregon trips for [spring Chinook](/spring-chinook) and [fall Chinook](/fall-chinook). Ask about dates and current conditions at (503) 936-9090 or through the [Catching Chrome contact page](/contact).",
+      },
+      {
+        type: 'faq',
+        items: [
+          {
+            q: "Can anglers shoot a sea lion that takes a fish?",
+            a: "No. The Marine Mammal Protection Act generally prohibits the public from hunting, killing, capturing, or harassing sea lions. Lethal removals require specific legal authorization and qualified managers.",
+          },
+          {
+            q: "Does the new study say sea lion removal never works?",
+            a: "No. It questions widespread removal in the marine ecosystem it modeled. The authors do not rule out targeted action at bottlenecks where predation is documented and fish are especially vulnerable.",
+          },
+          {
+            q: "Does reducing hake offer a better solution?",
+            a: "The model found greater potential salmon gains from reducing hake than from reducing pinnipeds. But expanded hake fishing could increase salmon bycatch, so the finding is not a recommendation to catch more hake.",
+          },
+        ],
+      },
+      { type: 'cta', label: 'Ask Ryan about dates', href: '/contact' },
+    ],
+  },
 ]
 
 export function getArticle(slug: string): Article | undefined {
