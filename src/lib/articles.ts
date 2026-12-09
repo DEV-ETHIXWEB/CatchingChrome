@@ -1486,6 +1486,148 @@ export const ARTICLES: Article[] = [
       { type: 'cta', label: 'Ask Ryan about dates', href: '/contact' },
     ],
   },
+  {
+    slug: 'salmon-fishing-mistakes',
+    title: "The Fish That Got Away: Five Salmon Fishing Mistakes I've Made, Too",
+    seoTitle: 'Five Salmon Fishing Mistakes to Avoid | Catching Chrome',
+    excerpt:
+      'Learn five common salmon fishing mistakes from an Oregon guide with 40+ years of experience, plus practical tips for landing your next Chinook.',
+    category: 'Salmon',
+    date: '2026-12-09',
+    readMins: 5,
+    image: '/Gallery/opt/20240818_102642-scaled-full.webp',
+    imageAlt:
+      'Angler holding a bright Chinook salmon aboard a Catching Chrome guide boat on the river',
+    body: [
+      {
+        type: 'p',
+        text: "After more than 40 years fishing Oregon's rivers, I've learned that losing a salmon can teach you as much as landing one. A big Chinook can expose a small mistake in seconds: too much pressure, a loose line, a rushed landing, or unchecked gear.",
+      },
+      {
+        type: 'p',
+        text: "Most salmon fishing mistakes happen when excitement takes over. Here are five lessons from the water and how to avoid making the same mistakes.",
+      },
+      { type: 'h2', text: "1. Fighting the Fish Instead of Playing It" },
+      {
+        type: 'p',
+        text: "When a big Chinook hits, the instinct is to pull hard and bring it toward the boat. I've made that mistake. But a salmon battling strong current puts serious pressure on your line, knot, and hook. Pull too aggressively, and a solid hookup can become a break-off.",
+      },
+      {
+        type: 'img',
+        src: "/articles/salmon-fishing-mistakes/control-the-fight.webp",
+        alt: "Control the fight, do not fight the fish: too much rod pressure on a Chinook versus a steady rod bend with a smooth drag",
+        width: 1600,
+        height: 900,
+        graphic: true,
+      },
+      {
+        type: 'p',
+        text: "Focus on control, not a tug-of-war. Keep a bend in the rod and let the drag release line during a strong run. Reel when the fish pauses; don't tighten the drag just to stop it. The right pressure depends on your setup, the fish, and the current.",
+      },
+      {
+        type: 'p',
+        text: "Follow your guide's instructions rather than adjusting by guesswork. The Utah Division of Wildlife Resources shares helpful [advice on fighting a fish](https://wildlife.utah.gov/blog/2023/09/07/learn-to-fish-casting-line-and-catching-fish).",
+      },
+      { type: 'h2', text: "2. Letting the Line Go Slack" },
+      {
+        type: 'p',
+        text: "A salmon doesn't always swim away from the boat. Sometimes it turns and charges toward you. If you don't reel quickly enough, the line loses tension, the rod goes soft, and the hook can come loose.",
+      },
+      {
+        type: 'p',
+        text: "Stay connected. When the fish swims toward you, reel fast enough to keep the line tight and the rod loaded. When it runs away, let the drag work instead of reeling against it.",
+      },
+      {
+        type: 'img',
+        src: "/articles/salmon-fishing-mistakes/line-tension.webp",
+        alt: "Why line tension matters: a slack line can loosen the hook, so reel quickly to keep the line tight as the salmon swims toward the boat",
+        width: 1600,
+        height: 900,
+        graphic: true,
+      },
+      {
+        type: 'p',
+        text: "Keeping up with a fast salmon takes practice. Your guide can tell you when to reel, give it room, or change your rod angle. Ask when you're unsure rather than guessing mid-fight.",
+      },
+      { type: 'h2', text: "3. Losing the Fish at the Boat" },
+      {
+        type: 'img',
+        src: "/articles/salmon-fishing-mistakes/landing-a-chinook.webp",
+        alt: "Landing a Chinook salmon in three steps from one boat: stay patient, guide the fish without lifting, then net the fish",
+        width: 1600,
+        height: 900,
+        graphic: true,
+      },
+      {
+        type: 'p',
+        text: "Getting a salmon close to the boat doesn't mean the fight is over. A fish that looks tired may make another run when it sees the boat or net. Anglers sometimes panic, lift the rod sharply, rush the landing, or try to swing a heavy fish aboard.",
+      },
+      {
+        type: 'p',
+        text: "Expect one more run. Keep steady pressure and guide the salmon toward the net instead of lifting it with your rod. On a guided trip, let your guide handle the net and call the final move. Your job is to maintain tension until the fish is safely in the mesh.",
+      },
+      {
+        type: 'p',
+        text: "Avoid pointing the rod directly at the fish or lifting it so high that you lose control. Stay patient right to the landing.",
+      },
+      { type: 'h2', text: "4. Leaving Before the Tide Changes" },
+      {
+        type: 'p',
+        text: "After a long stretch without a bite, it's tempting to assume the fish aren't there and call it a day. But on tide-affected stretches of the lower Columbia River, leaving too early can mean missing a better opportunity.",
+      },
+      {
+        type: 'p',
+        text: "Tides influence current, bait movement, and where salmon hold. The Oregon Department of Fish and Wildlife explains this in its [10 tips for Buoy 10 fishing](https://myodfw.com/articles/10-tips-buoy-10-fishing). Incoming tides can bring cooler ocean water and baitfish, while the first hour after high slack tide can be productive as the current begins to ebb.",
+      },
+      {
+        type: 'p',
+        text: "These are patterns, not guarantees. Conditions vary by location and weather. A tide chart helps, but it doesn't tell the whole story. I watch the current and adjust my approach rather than judging the day by one slow stretch.",
+      },
+      {
+        type: 'p',
+        text: "Sometimes, staying a little longer is worth it.",
+      },
+      {
+        type: 'img',
+        src: "/articles/salmon-fishing-mistakes/tides-and-gear.webp",
+        alt: "Read the water and check your gear: incoming and outgoing tides move baitfish, and the hook, knot, line, leader and drag should be inspected before the next cast",
+        width: 1600,
+        height: 900,
+        graphic: true,
+      },
+      { type: 'h2', text: "5. Ignoring the Small Stuff" },
+      {
+        type: 'p',
+        text: "A dull hook, frayed leader, weak knot, or poorly adjusted drag may seem minor before the first bite. When a salmon takes the bait, any one of them can determine whether you land it.",
+      },
+      {
+        type: 'p',
+        text: "Check your knots, leaders, hooks, and drag before fishing. Inspect the line again after landing a fish or dealing with a snag. If you spot damage, retie before casting. If something feels wrong, speak up rather than hoping it will sort itself out.",
+      },
+      {
+        type: 'p',
+        text: "On my Catching Chrome trips, I provide the rods, reels, tackle, and bait, and walk anglers through the process. You don't need your own setup or prior experience. Before the first cast, I'll explain how the drag should feel and what to do when a fish runs. Let me know if something gets tangled or doesn't feel right. It's easier to fix a small problem before the next bite.",
+      },
+      { type: 'h2', text: "The Real Lesson" },
+      {
+        type: 'p',
+        text: "After more than four decades on Oregon's rivers, I know not every fish makes it into the net. Even experienced anglers lose salmon, and no technique guarantees a successful landing.",
+      },
+      {
+        type: 'p',
+        text: "Learn from each trip: avoid unnecessary force, stay connected when the fish moves toward you, be patient at the boat, watch the tides, and check your equipment.",
+      },
+      {
+        type: 'p',
+        text: "These lessons apply to first-time anglers and seasoned fishermen alike. Before heading out, read my [Oregon fall Chinook fishing guide](/articles/oregon-fall-chinook-salmon-fishing-guide) and [guided fishing trip packing list](/articles/what-to-bring-guided-fishing-trip-oregon).",
+      },
+      {
+        type: 'p',
+        text: "Ready to get on the water? [Get in touch with me](/contact), and I'll help you prepare for a great day of fishing. You might not land every salmon, but you'll learn a little more for the next one.",
+      },
+      { type: 'cta', label: 'Plan a trip with Ryan', href: '/contact' },
+    ],
+  },
 ]
 
 export function getArticle(slug: string): Article | undefined {
